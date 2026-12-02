@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
-import { HiDownload, HiMail } from 'react-icons/hi';
+import { HiDownload, HiMail, HiFolderOpen } from 'react-icons/hi';
 import { FaLinkedinIn, FaInstagram } from 'react-icons/fa';
 import ParticleBackground from './ParticleBackground';
 import './Hero.css';
@@ -88,6 +88,26 @@ export default function Hero() {
               <a href="#contact" className="btn btn-outline" id="contact-btn"
                 onClick={(e) => { e.preventDefault(); document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' }); }}>
                 <HiMail /> Contact Me
+                <motion.div
+  className="hero__actions"
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 1 }}
+>
+  <a href="/CV_Ilham_Ardiansyah.pdf" download className="btn btn-primary" id="download-cv-btn">
+    <HiDownload /> Download CV
+  </a>
+
+  <a href="#contact" className="btn btn-outline" id="contact-btn"
+    onClick={(e) => { e.preventDefault(); document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' }); }}>
+    <HiMail /> Contact Me
+  </a>
+
+  {/* ===== TOMBOL BARU: BERKAS PENDUKUNG ===== */}
+  <a href="/Berkas_Pendukung_Ilham_Ardiansyah.pdf" download className="btn btn-outline" id="supporting-docs-btn">
+    <HiFolderOpen /> Berkas Pendukung
+  </a>
+</motion.div>
               </a>
             </motion.div>
 

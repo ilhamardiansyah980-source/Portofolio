@@ -7,7 +7,7 @@ const experiences = [
   {
     title: 'Operasional & Monitoring Produksi',
     company: 'PT Suri Tani Pemuka',
-    location: 'Indonesia',
+    location: 'Anyer Banten',
     period: '2025',
     description:
       'Terlibat dalam kegiatan operasional dan monitoring proses kerja untuk memastikan kegiatan berjalan sesuai prosedur dan target yang ditetapkan.',
@@ -17,11 +17,12 @@ const experiences = [
       'Bekerja secara kolaboratif dengan tim dalam mendukung kelancaran kegiatan operasional dan pencapaian target kerja',
     ],
     isCurrent: true,
+          image: '/Anyer.jpeg',
   },
   {
-    title: 'SAIL Batch 9 Program',
+    title: 'SAIL Batch 9 STP',
     company: 'PT Suri Tani Pemuka',
-    location: 'Indonesia',
+    location: 'Pangandaran, Jawa Barat',
     period: '2025',
     description:
       'Mengikuti program SAIL Batch 9 di PT Suri Tani Pemuka dan terlibat dalam berbagai kegiatan operasional perusahaan di bidang akuakultur.',
@@ -31,11 +32,14 @@ const experiences = [
       'Memahami alur distribusi dan penjualan hasil budidaya serta mengembangkan kemampuan kerja sama tim, komunikasi, dan adaptasi di lingkungan industri',
     ],
     isCurrent: false,
+          isCurrent: false,
+      image: '/sail.jpeg',
+    },
   },
   {
     title: 'Praktik Kerja Lapangan',
     company: 'Balai Benih Ikan (BBI) Ciganjur',
-    location: 'Jakarta',
+    location: 'Ciganjur, Jakarta Selatan',
     period: '2025',
     description:
       'Mendukung kegiatan operasional melalui monitoring rutin, pengelolaan kebutuhan kerja, serta penerapan prosedur untuk menjaga kualitas proses.',
@@ -57,6 +61,7 @@ const experiences = [
       'Monitoring kondisi lingkungan kerja dan pelaksanaan prosedur kerja',
     ],
     isCurrent: false,
+          image: '/brbih.jpeg',
   },
 ];
 

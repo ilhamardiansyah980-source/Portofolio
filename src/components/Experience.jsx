@@ -32,12 +32,12 @@ const experiences = [
       'Memahami alur distribusi dan penjualan hasil budidaya serta mengembangkan kemampuan kerja sama tim, komunikasi, dan adaptasi di lingkungan industri',
     ],
     isCurrent: false,
-          isCurrent: false,
+         
       image: '/sail.jpeg',
     },
-  },
+  
   {
-    title: 'Praktik Kerja Lapangan',
+    title: 'Praktik Kerja Lapang',
     company: 'Balai Benih Ikan (BBI) Ciganjur',
     location: 'Ciganjur, Jakarta Selatan',
     period: '2025',

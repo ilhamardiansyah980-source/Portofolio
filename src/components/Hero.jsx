@@ -77,18 +77,6 @@ export default function Hero() {
             </motion.p>
 
             <motion.div
-              className="hero__actions"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1 }}
-            >
-              <a href="/CV_Ilham_Ardiansyah.pdf" download className="btn btn-primary" id="download-cv-btn">
-                <HiDownload /> Download CV
-              </a>
-              <a href="#contact" className="btn btn-outline" id="contact-btn"
-                onClick={(e) => { e.preventDefault(); document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' }); }}>
-                <HiMail /> Contact Me
-                <motion.div
   className="hero__actions"
   initial={{ opacity: 0, y: 20 }}
   animate={{ opacity: 1, y: 0 }}
@@ -98,14 +86,27 @@ export default function Hero() {
     <HiDownload /> Download CV
   </a>
 
-  <a href="#contact" className="btn btn-outline" id="contact-btn"
-    onClick={(e) => { e.preventDefault(); document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' }); }}>
+  <a
+    href="#contact"
+    className="btn btn-outline"
+    id="contact-btn"
+    onClick={(e) => {
+      e.preventDefault();
+      document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+    }}
+  >
     <HiMail /> Contact Me
   </a>
 
-  {/* ===== TOMBOL BARU: BERKAS PENDUKUNG ===== */}
-  <a href="/Berkas_Pendukung_Ilham_Ardiansyah.pdf" download className="btn btn-outline" id="supporting-docs-btn">
+  <a
+    href="/Berkas_Pendukung_Ilham_Ardiansyah.pdf"
+    download
+    className="btn btn-outline"
+    id="supporting-docs-btn"
+  >
     <HiFolderOpen /> Berkas Pendukung
+  </a>
+</motion.div>
   </a>
 </motion.div>
               </a>

@@ -43,7 +43,7 @@ export default function About() {
               </h3>
               <p className="about__paragraph">
                 Saya Ilham Ardiansyah, lulusan program studi Teknologi dan Manajemen
-                Akuakultur Terapan dari IPB University (Institut Pertanian Bogor)
+                Pembenihan Ikan dari IPB University
                 angkatan 2026 dengan gelar Sarjana Terapan Perikanan (S.Tr.Pi.).
               </p>
               <p className="about__paragraph">

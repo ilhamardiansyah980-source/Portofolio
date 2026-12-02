@@ -47,7 +47,7 @@ export default function Education() {
               </h3>
               <p className="education__school">IPB University</p>
               <p className="education__major">
-                Teknologi dan Manajemen Akuakultur Terapan
+                Teknologi dan Manajemen Pembenihan Ikan
               </p>
               <div className="education__meta">
                 <span className="education__meta-item">

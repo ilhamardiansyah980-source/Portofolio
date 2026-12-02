@@ -104,6 +104,14 @@ export default function Experience() {
 
               <div className="experience__card glass-card">
                 {exp.isCurrent && <span className="experience__badge">Terbaru</span>}
+                {exp.image && (
+  <img
+    src={exp.image}
+    alt={exp.company}
+    className="experience__image"
+    loading="lazy"
+  />
+)}
                 <h3 className="experience__title">{exp.title}</h3>
                 <p className="experience__company">{exp.company}</p>
 

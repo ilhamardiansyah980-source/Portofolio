@@ -10,8 +10,8 @@ const contactInfo = [
   {
     icon: <HiMail />,
     label: 'Email',
-    value: 'ilhamardiansyah980@gmail.com',
-    href: 'mailto:ilhamardiansyah980@gmail.com',
+    value: 'ilhamardiansyah14339@gmail.com',
+    href: 'mailto:ilhamardiansyah14339@gmail.com',
   },
   {
     icon: <HiPhone />,

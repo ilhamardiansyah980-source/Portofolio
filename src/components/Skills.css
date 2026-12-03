@@ -121,9 +121,20 @@
   color: var(--color-secondary);
   background: rgba(229, 62, 62, 0.05);
 }
+.skills__hard {
+  margin-top: 3rem;
+}
 
+.skills__hard-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
 @media (max-width: 768px) {
   .skills__grid {
+    grid-template-columns: 1fr;
+  }  
+  .skills__hard-list {
     grid-template-columns: 1fr;
   }
 }

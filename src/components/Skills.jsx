@@ -7,10 +7,10 @@ import {
 import { GiTropicalFish, GiWaterDrop } from 'react-icons/gi';
 import {
   SiUbuntu, SiDocker, SiNginx, SiGit, SiGithub,
-  SiVisualstudiocode, SiArduino, SiSketchup,
 } from 'react-icons/si';
 import {
   FaFileCode, FaCloudUploadAlt, FaMicrosoft, FaMapMarkedAlt,
+  FaCode, FaMicrochip, FaCube,
 } from 'react-icons/fa';
 import './Skills.css';
 
@@ -38,9 +38,9 @@ const hardSkills = [
   { icon: <SiGit />, name: 'Git', color: '#F05032' },
   { icon: <SiGithub />, name: 'GitHub', color: '#ffffff' },
   { icon: <FaMicrosoft />, name: 'Microsoft Office', color: '#D83B01' },
-  { icon: <SiVisualstudiocode />, name: 'Visual Studio Code', color: '#007ACC' },
-  { icon: <SiArduino />, name: 'Arduino Uno', color: '#00979D' },
-  { icon: <SiSketchup />, name: 'SketchUp', color: '#005F9E' },
+  { icon: <FaCode />, name: 'Visual Studio Code', color: '#007ACC' },
+  { icon: <FaMicrochip />, name: 'Arduino Uno', color: '#00979D' },
+  { icon: <FaCube />, name: 'SketchUp', color: '#005F9E' },
   { icon: <FaMapMarkedAlt />, name: 'ArcGIS', color: '#2C7AC3' },
 ];
 export default function Skills() {

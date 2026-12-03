@@ -165,7 +165,7 @@ export default function Skills() {
           </motion.div>
         </div>      
 
-        {/* ===== HARD SKILLS (BARU) ===== */}
+               {/* ===== HARD SKILLS (BARU) ===== */}
         <motion.div
           className="skills__hard"
           initial={{ opacity: 0, y: 40 }}
@@ -176,7 +176,8 @@ export default function Skills() {
             <span className="skills__category-dot" />
             Hard Skills
           </h3>
-                      {hardSkills.map((skill, index) => (
+          <div className="skills__hard-list">
+            {hardSkills.map((skill, index) => (
               <motion.div
                 key={skill.name}
                 className="skills__hard-card glass-card"
@@ -195,6 +196,5 @@ export default function Skills() {
         </motion.div>
       </div>
     </section>
-   
   );
 }

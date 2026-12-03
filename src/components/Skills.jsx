@@ -5,6 +5,8 @@ import {
   HiUserGroup, HiLightBulb, HiChat, HiClock,
 } from 'react-icons/hi';
 import { GiTropicalFish, GiWaterDrop } from 'react-icons/gi';
+import { SiUbuntu, SiDocker, SiNginx, SiGit, SiGithub } from 'react-icons/si';
+import { FaFileCode, FaCloudUploadAlt } from 'react-icons/fa';
 import './Skills.css';
 
 const technicalSkills = [
@@ -22,7 +24,15 @@ const softSkills = [
   { icon: <HiChat />, name: 'Communication', level: 85 },
   { icon: <HiClock />, name: 'Time Management', level: 82 },
 ];
-
+const hardSkills = [
+  { icon: <SiUbuntu />, name: 'Linux (Ubuntu)', level: 75, color: '#E95420' },
+  { icon: <SiDocker />, name: 'Docker', level: 70, color: '#2496ED' },
+  { icon: <FaFileCode />, name: 'Dockerfile', level: 70, color: '#2496ED' },
+  { icon: <FaCloudUploadAlt />, name: 'Docker Hub', level: 65, color: '#2496ED' },
+  { icon: <SiNginx />, name: 'Nginx', level: 65, color: '#009639' },
+  { icon: <SiGit />, name: 'Git', level: 75, color: '#F05032' },
+  { icon: <SiGithub />, name: 'GitHub', level: 75, color: '#ffffff' },
+];
 export default function Skills() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-100px' });
@@ -143,8 +153,49 @@ export default function Skills() {
               </div>
             </motion.div>
           </motion.div>
-        </div>
+        </div>      
+
+        {/* ===== HARD SKILLS (BARU) ===== */}
+        <motion.div
+          className="skills__hard"
+          initial={{ opacity: 0, y: 40 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.6 }}
+        >
+          <h3 className="skills__category-title">
+            <span className="skills__category-dot" />
+            Hard Skills
+          </h3>
+          <div className="skills__hard-list">
+            {hardSkills.map((skill, index) => (
+              <motion.div
+                key={skill.name}
+                className="skills__item glass-card"
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.5, delay: 0.7 + index * 0.08 }}
+              >
+                <div className="skills__item-header">
+                  <div className="skills__item-icon" style={{ color: skill.color }}>
+                    {skill.icon}
+                  </div>
+                  <span className="skills__item-name">{skill.name}</span>
+                  <span className="skills__item-percent">{skill.level}%</span>
+                </div>
+                <div className="skills__bar-track">
+                  <motion.div
+                    className="skills__bar-fill"
+                    initial={{ width: 0 }}
+                    animate={isInView ? { width: `${skill.level}%` } : {}}
+                    transition={{ duration: 1, delay: 0.9 + index * 0.1, ease: [0.34, 1.56, 0.64, 1] }}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
       </div>
     </section>
+   
   );
 }

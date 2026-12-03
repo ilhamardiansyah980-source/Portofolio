@@ -39,7 +39,7 @@ export default function About() {
           >
             <div className="about__text-content">
               <h3 className="about__heading">
-                Passionate <span className="text-accent">Production Supervisor</span>
+                Self <span className="text-accent">Profile</span>
               </h3>
               <p className="about__paragraph">
                 Saya merupakan lulusan Teknologi dan Manajemen Pembenihan Ikan dari IPB University

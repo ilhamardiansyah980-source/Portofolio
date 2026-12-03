@@ -48,6 +48,7 @@ const experiences = [
       'Penerapan prosedur operasional untuk menjaga kualitas proses',
     ],
     isCurrent: false,
+    image: '/bbi.jpeg',
   },
   {
     title: 'Praktik Kerja Lapangan',

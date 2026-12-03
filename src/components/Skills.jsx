@@ -5,8 +5,13 @@ import {
   HiUserGroup, HiLightBulb, HiChat, HiClock,
 } from 'react-icons/hi';
 import { GiTropicalFish, GiWaterDrop } from 'react-icons/gi';
-import { SiUbuntu, SiDocker, SiNginx, SiGit, SiGithub } from 'react-icons/si';
-import { FaFileCode, FaCloudUploadAlt } from 'react-icons/fa';
+import {
+  SiUbuntu, SiDocker, SiNginx, SiGit, SiGithub,
+  SiVisualstudiocode, SiArduino, SiSketchup,
+} from 'react-icons/si';
+import {
+  FaFileCode, FaCloudUploadAlt, FaMicrosoft, FaMapMarkedAlt,
+} from 'react-icons/fa';
 import './Skills.css';
 
 const technicalSkills = [
@@ -25,13 +30,18 @@ const softSkills = [
   { icon: <HiClock />, name: 'Time Management', level: 82 },
 ];
 const hardSkills = [
-  { icon: <SiUbuntu />, name: 'Linux (Ubuntu)', level: 75, color: '#E95420' },
-  { icon: <SiDocker />, name: 'Docker', level: 70, color: '#2496ED' },
-  { icon: <FaFileCode />, name: 'Dockerfile', level: 70, color: '#2496ED' },
-  { icon: <FaCloudUploadAlt />, name: 'Docker Hub', level: 65, color: '#2496ED' },
-  { icon: <SiNginx />, name: 'Nginx', level: 65, color: '#009639' },
-  { icon: <SiGit />, name: 'Git', level: 75, color: '#F05032' },
-  { icon: <SiGithub />, name: 'GitHub', level: 75, color: '#ffffff' },
+  { icon: <SiUbuntu />, name: 'Linux (Ubuntu)', color: '#E95420' },
+  { icon: <SiDocker />, name: 'Docker', color: '#2496ED' },
+  { icon: <FaFileCode />, name: 'Dockerfile', color: '#2496ED' },
+  { icon: <FaCloudUploadAlt />, name: 'Docker Hub', color: '#2496ED' },
+  { icon: <SiNginx />, name: 'Nginx', color: '#009639' },
+  { icon: <SiGit />, name: 'Git', color: '#F05032' },
+  { icon: <SiGithub />, name: 'GitHub', color: '#ffffff' },
+  { icon: <FaMicrosoft />, name: 'Microsoft Office', color: '#D83B01' },
+  { icon: <SiVisualstudiocode />, name: 'Visual Studio Code', color: '#007ACC' },
+  { icon: <SiArduino />, name: 'Arduino Uno', color: '#00979D' },
+  { icon: <SiSketchup />, name: 'SketchUp', color: '#005F9E' },
+  { icon: <FaMapMarkedAlt />, name: 'ArcGIS', color: '#2C7AC3' },
 ];
 export default function Skills() {
   const ref = useRef(null);
@@ -138,7 +148,7 @@ export default function Skills() {
                 Other Skills
               </h3>
               <div className="skills__tag-list">
-                {['Microsoft Office', 'HACCP', 'GMP', 'SSOP', 'Inventory Management',
+                {['HACCP', 'GMP', 'SSOP', 'Inventory Management',
                   'Budgeting', 'Reporting', 'Team Building'].map((tag, i) => (
                   <motion.span
                     key={tag}
@@ -166,30 +176,19 @@ export default function Skills() {
             <span className="skills__category-dot" />
             Hard Skills
           </h3>
-          <div className="skills__hard-list">
-            {hardSkills.map((skill, index) => (
+                      {hardSkills.map((skill, index) => (
               <motion.div
                 key={skill.name}
-                className="skills__item glass-card"
+                className="skills__hard-card glass-card"
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.7 + index * 0.08 }}
+                transition={{ duration: 0.5, delay: 0.7 + index * 0.06 }}
+                whileHover={{ y: -6 }}
               >
-                <div className="skills__item-header">
-                  <div className="skills__item-icon" style={{ color: skill.color }}>
-                    {skill.icon}
-                  </div>
-                  <span className="skills__item-name">{skill.name}</span>
-                  <span className="skills__item-percent">{skill.level}%</span>
+                <div className="skills__hard-icon" style={{ color: skill.color }}>
+                  {skill.icon}
                 </div>
-                <div className="skills__bar-track">
-                  <motion.div
-                    className="skills__bar-fill"
-                    initial={{ width: 0 }}
-                    animate={isInView ? { width: `${skill.level}%` } : {}}
-                    transition={{ duration: 1, delay: 0.9 + index * 0.1, ease: [0.34, 1.56, 0.64, 1] }}
-                  />
-                </div>
+                <span className="skills__hard-name">{skill.name}</span>
               </motion.div>
             ))}
           </div>

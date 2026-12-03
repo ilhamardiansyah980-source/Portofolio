@@ -5,7 +5,7 @@ import './Experience.css';
 
 const experiences = [
   {
-    title: 'Operasional & Monitoring Produksi',
+    title: 'Staff hatchery',
     company: 'PT Suri Tani Pemuka',
     location: 'Anyer Banten',
     period: '2025',
@@ -20,7 +20,7 @@ const experiences = [
           image: '/Anyer.jpeg',
   },
   {
-    title: 'SAIL Batch 9 STP',
+    title: 'Shrimp Farm Technician',
     company: 'PT Suri Tani Pemuka',
     location: 'Pangandaran, Jawa Barat',
     period: '2025',

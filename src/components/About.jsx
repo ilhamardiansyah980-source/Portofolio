@@ -7,7 +7,7 @@ import './About.css';
 const stats = [
   { icon: <HiBriefcase />, value: 'Fresh Graduate', label: 'Status' },
   { icon: <HiAcademicCap />, value: 'S.Tr.Pi.', label: 'Gelar' },
-  { icon: <HiStar />, value: 'IPB', label: 'Universitas' },
+  { icon: <HiStar />, value: 'IPB University', label: 'Universitas' },
   { icon: <HiUserGroup />, value: 'Leader', label: 'Karakter' },
 ];
 

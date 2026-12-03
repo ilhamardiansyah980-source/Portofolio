@@ -42,15 +42,15 @@ export default function About() {
                 Passionate <span className="text-accent">Production Supervisor</span>
               </h3>
               <p className="about__paragraph">
-                Saya Ilham Ardiansyah, lulusan program studi Teknologi dan Manajemen
-                Pembenihan Ikan dari IPB University
-                angkatan 2026 dengan gelar Sarjana Terapan Perikanan (S.Tr.Pi.).
+                Saya merupakan lulusan Teknologi dan Manajemen Pembenihan Ikan dari IPB University
+                dengan ketertarikan pada bidang perikanan, khususnya kegiatan produksi, pengelolaan operasional, dan pengembangan sistem kerja. 
+                Selama masa studi, saya memperoleh pengalaman melalui kegiatan praktik lapangan, penelitian, 
+                serta keterlibatan langsung dalam operasional budidaya dan pembenihan ikan.
               </p>
               <p className="about__paragraph">
-                Selama menempuh pendidikan, saya mengembangkan pemahaman mendalam
-                tentang manajemen produksi, pengendalian kualitas, dan optimalisasi
-                proses di industri akuakultur. Saya memiliki jiwa kepemimpinan yang kuat
-                dan mampu bekerja dalam tim maupun secara mandiri.
+                Saya terbiasa bekerja secara sistematis, memperhatikan detail, dan bertanggung jawab terhadap pekerjaan. 
+                Saat ini, saya juga sedang mengembangkan kemampuan di bidang teknologi, khususnya DevOps,
+                sebagai bagian dari upaya memperluas pengetahuan dan keterampilan di luar latar belakang akademik saya.
               </p>
               <p className="about__paragraph">
                 Saya berdedikasi untuk menerapkan ilmu dan keterampilan yang saya miliki

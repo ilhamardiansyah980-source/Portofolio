@@ -97,15 +97,14 @@ export default function Hero() {
   >
     <HiMail /> Contact Me
   </a>
-
-  <a
-    href="/Berkas_Pendukung_Ilham_Ardiansyah.pdf"
-    download
-    className="btn btn-outline"
-    id="supporting-docs-btn"
-  >
-    <HiFolderOpen /> Berkas Pendukung
-  </a>
+            <a
+  href="/dokumen/Ilham%20Ardiansyah.zip"
+  download="Berkas_Pendukung_Ilham_Ardiansyah.zip"
+  className="btn btn-outline"
+  id="supporting-docs-btn"
+>
+  <HiFolderOpen /> Berkas Pendukung
+</a>
 </motion.div>
   
 

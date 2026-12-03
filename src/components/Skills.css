@@ -127,14 +127,47 @@
 
 .skills__hard-list {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.25rem;
 }
+
+.skills__hard-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1.75rem 1rem;
+  text-align: center;
+  cursor: default;
+  transition: var(--transition-base);
+}
+
+.skills__hard-card:hover {
+  border-color: var(--color-secondary);
+}
+
+.skills__hard-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: rgba(229, 62, 62, 0.1);
+  font-size: 2rem;
+}
+
+.skills__hard-name {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
 @media (max-width: 768px) {
   .skills__grid {
     grid-template-columns: 1fr;
-  }  
+  }
   .skills__hard-list {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 }

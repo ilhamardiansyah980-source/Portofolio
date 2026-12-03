@@ -107,10 +107,7 @@ export default function Hero() {
     <HiFolderOpen /> Berkas Pendukung
   </a>
 </motion.div>
-  </a>
-</motion.div>
-              </a>
-            </motion.div>
+  
 
             <motion.div
               initial={{ opacity: 0 }}

@@ -34,19 +34,19 @@ const pencapaian = [
     judul: "Peserta Program Ormawa Membangun Negeri (POMN)",
     deskripsi: "Terlibat dalam program pengabdian dan pemberdayaan masyarakat melalui organisasi mahasiswa.",
     label: "Program",
-    foto: ["/dokumentasi/ser-pomn.jpg"],
+    foto: ["/dokumen/ser-pomn.jpg"],
   },
 ];
 
 // ====== DOKUMENTASI SERTIFIKAT LAINNYA (galeri terpisah di bawah timeline) ======
 const sertifikatLain = [
-  "/dokumentasi/ser-brbih.jpg",
-  "/dokumentasi/ser-him.jpg",
-  "/dokumentasi/ser-ikn.jpg",
-  "/dokumentasi/ser-kapija.jpg",
-  "/dokumentasi/ser-kapija2.jpg",
-  "/dokumentasi/ser-sae.jpg",
-  "/dokumentasi/ser-stp.jpg",
+  "/dokumen/ser-brbih.jpg",
+  "/dokumen/ser-him.jpg",
+  "/dokumen/ser-ikn.jpg",
+  "/dokumen/ser-kapija.jpg",
+  "/dokumen/ser-kapija2.jpg",
+  "/dokumen/ser-sae.jpg",
+  "/dokumen/ser-stp.jpg",
 ];
 
 const css = `

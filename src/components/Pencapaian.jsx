@@ -23,7 +23,7 @@ const pencapaian = [
     label: "Publikasi",
   },
   {
-    tahun: "—",
+    tahun: "2024",
     judul: "Peserta Program Ormawa Membangun Negeri (POMN)",
     deskripsi: "Terlibat dalam program pengabdian dan pemberdayaan masyarakat melalui organisasi mahasiswa.",
     label: "Program",

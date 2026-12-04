@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 // ====== DATA PENCAPAIAN (timeline) ======
 // Foto ada di folder public/dokumentasi/. Spasi pada nama file ditulis %20.
-const Achievement = [
+const pencapaian = [
   {
     tahun: "2025",
     judul: "Peserta Program Synergized Aquaculture Innovative Learning (SAIL) Batch 9",

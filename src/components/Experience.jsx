@@ -82,7 +82,7 @@ export default function Experience() {
           <div className="red-line" />
           <h2 className="section-title">Experience</h2>
           <p className="section-subtitle">
-            Perjalanan profesional dan pengalaman kerja saya
+            Pengalaman
           </p>
         </motion.div>
 

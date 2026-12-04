@@ -8,7 +8,7 @@ const pencapaian = [
     judul: "Peserta Program Synergized Aquaculture Innovative Learning (SAIL) Batch 9",
     deskripsi: "Mengikuti program pembelajaran inovasi akuakultur secara terpadu.",
     label: "Program",
-    foto: ["/dokumentasi/ser-sail.jpg"],
+    foto: ["/dokumen/ser-sail.jpg"],
   },
   {
     tahun: "2024",

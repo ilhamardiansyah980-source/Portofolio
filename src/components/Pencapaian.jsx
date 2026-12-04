@@ -8,7 +8,7 @@ const pencapaian = [
     judul: "Peserta Program Synergized Aquaculture Innovative Learning (SAIL) Batch 9",
     deskripsi: "Mengikuti program pembelajaran inovasi akuakultur secara terpadu.",
     label: "Program",
-    foto: ["/dokumentasi/ser%20sail.jpg"],
+    foto: ["/dokumentasi/ser-sail.jpg"],
   },
   {
     tahun: "2024",
@@ -34,19 +34,19 @@ const pencapaian = [
     judul: "Peserta Program Ormawa Membangun Negeri (POMN)",
     deskripsi: "Terlibat dalam program pengabdian dan pemberdayaan masyarakat melalui organisasi mahasiswa.",
     label: "Program",
-    foto: ["/dokumentasi/ser%20pomn.jpg"],
+    foto: ["/dokumentasi/ser-pomn.jpg"],
   },
 ];
 
 // ====== DOKUMENTASI SERTIFIKAT LAINNYA (galeri terpisah di bawah timeline) ======
 const sertifikatLain = [
-  "/dokumentasi/ser%20brbih.jpg",
-  "/dokumentasi/ser%20him.jpg",
-  "/dokumentasi/ser%20ikn.jpg",
-  "/dokumentasi/ser%20kapija.jpg",
-  "/dokumentasi/ser%20kapija%202.jpg",
-  "/dokumentasi/ser%20sae.jpg",
-  "/dokumentasi/ser%20stp.jpg",
+  "/dokumentasi/ser-brbih.jpg",
+  "/dokumentasi/ser-him.jpg",
+  "/dokumentasi/ser-ikn.jpg",
+  "/dokumentasi/ser-kapija.jpg",
+  "/dokumentasi/ser-kapija2.jpg",
+  "/dokumentasi/ser-sae.jpg",
+  "/dokumentasi/ser-stp.jpg",
 ];
 
 const css = `

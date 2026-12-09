@@ -28,8 +28,8 @@ const contactInfo = [
 ];
 
 const socialLinks = [
-  { icon: <FaLinkedinIn />, href: 'https://linkedin.com', label: 'LinkedIn' },
-  { icon: <FaInstagram />, href: 'https://instagram.com', label: 'Instagram' },
+ { icon: <FaLinkedinIn />, href: 'https://www.linkedin.com/in/ilham-ardiansyah-8ba203295', label: 'LinkedIn' },
+{ icon: <FaInstagram />, href: 'https://www.instagram.com/ilhmardnsyah', label: 'Instagram' },
   { icon: <FaWhatsapp />, href: 'https://wa.me/6285760412378', label: 'WhatsApp' },
 ];
 

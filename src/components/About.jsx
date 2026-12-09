@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import {
   HiAcademicCap,
   HiBriefcase,
-  HiStar,
+  HiOfficeBuilding,
   HiBadgeCheck
 } from 'react-icons/hi';
 import './About.css';
@@ -23,10 +23,10 @@ const stats = [
     color: '#FFC857',
   },
   {
-    icon: <HiStar />,
-    value: 'IPB University',
-    label: 'Universitas',
-    color: '#55C2A3',
+  icon: <HiOfficeBuilding />,
+  value: 'IPB University',
+  label: 'Universitas',
+  color: '#55C2A3',
   },
   {
     icon: <HiBadgeCheck />,

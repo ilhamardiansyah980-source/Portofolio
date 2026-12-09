@@ -1,3 +1,4 @@
+
 .about {
   background: var(--bg-gradient);
   position: relative;
@@ -60,7 +61,7 @@
   cursor: default;
 }
 
-
+/* ICON DESIGN */
 .about__stat-icon {
   width: 58px;
   height: 58px;
@@ -70,29 +71,21 @@
   justify-content: center;
   border-radius: 18px;
 
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.12),
-    rgba(255, 255, 255, 0.04)
-  );
-
-  color: var(--icon-color);
-  font-size: 2rem;
-
+  background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
 
-  box-shadow: 0 4px 20px
-    color-mix(in srgb, var(--icon-color) 18%, transparent);
+  color: var(--color-secondary);
+  font-size: 2rem;
 
+  box-shadow: 0 5px 20px rgba(229, 62, 62, 0.12);
   transition: all 0.3s ease;
 }
 
 .about__stat-card:hover .about__stat-icon {
   transform: translateY(-3px) scale(1.08);
-  box-shadow: 0 6px 25px
-    color-mix(in srgb, var(--icon-color) 30%, transparent);
+  background: rgba(229, 62, 62, 0.15);
+  box-shadow: 0 5px 25px rgba(229, 62, 62, 0.25);
 }
-
 
 .about__stat-info {
   display: flex;

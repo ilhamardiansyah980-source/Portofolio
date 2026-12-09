@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion';
-import { useInView } from 'framer-motion';
+
+import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import {
   HiAcademicCap,
@@ -8,9 +8,6 @@ import {
   HiBadgeCheck
 } from 'react-icons/hi';
 import './About.css';
-
-
-
 
 const stats = [
   {
@@ -41,11 +38,15 @@ const stats = [
 
 export default function About() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const isInView = useInView(ref, {
+    once: true,
+    margin: '-100px'
+  });
 
   return (
     <section className="about section" id="about">
       <div className="container" ref={ref}>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -59,6 +60,7 @@ export default function About() {
         </motion.div>
 
         <div className="about__grid">
+
           <motion.div
             className="about__text-card glass-card"
             initial={{ opacity: 0, x: -50 }}
@@ -69,17 +71,20 @@ export default function About() {
               <h3 className="about__heading">
                 Self <span className="text-accent">Profile</span>
               </h3>
+
               <p className="about__paragraph">
                 Saya merupakan lulusan Teknologi dan Manajemen Pembenihan Ikan dari IPB University
-                dengan ketertarikan pada bidang perikanan, khususnya kegiatan produksi, pengelolaan operasional, dan pengembangan sistem kerja. 
-                Selama masa studi, saya memperoleh pengalaman melalui kegiatan praktik lapangan, penelitian, 
+                dengan ketertarikan pada bidang perikanan, khususnya kegiatan produksi, pengelolaan operasional, dan pengembangan sistem kerja.
+                Selama masa studi, saya memperoleh pengalaman melalui kegiatan praktik lapangan, penelitian,
                 serta keterlibatan langsung dalam operasional budidaya dan pembenihan ikan.
               </p>
+
               <p className="about__paragraph">
-                Saya terbiasa bekerja secara sistematis, memperhatikan detail, dan bertanggung jawab terhadap pekerjaan. 
+                Saya terbiasa bekerja secara sistematis, memperhatikan detail, dan bertanggung jawab terhadap pekerjaan.
                 Saat ini, saya juga sedang mengembangkan kemampuan di bidang teknologi, khususnya DevOps,
                 sebagai bagian dari upaya memperluas pengetahuan dan keterampilan di luar latar belakang akademik saya.
               </p>
+
               <p className="about__paragraph">
                 Saya berdedikasi untuk menerapkan ilmu dan keterampilan yang saya miliki
                 sebagai Supervisor Produksi, dengan fokus pada efisiensi operasional,
@@ -87,16 +92,12 @@ export default function About() {
               </p>
             </div>
           </motion.div>
-          
-<motion.div
-  className="about__stat-icon"
-  style={{ '--icon-color': stat.color }}
-  whileHover={{ scale: 1.12, rotate: 8 }}
-  transition={{ type: 'spring', stiffness: 300 }}
->
-  {stat.icon}
-</motion.div>
-          
+
+          <motion.div
+            className="about__stats"
+            initial={{ opacity: 0, x: 50 }}
+            animate={isInView ? { opacity: 1, x: 0 } : {}}
+            transition={{ duration: 0.6, delay: 0.4 }}
           >
             {stats.map((stat, index) => (
               <motion.div
@@ -104,16 +105,35 @@ export default function About() {
                 className="about__stat-card glass-card"
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: 0.5 + index * 0.1 }}
+                transition={{
+                  duration: 0.5,
+                  delay: 0.5 + index * 0.1
+                }}
               >
-                <div className="about__stat-icon">{stat.icon}</div>
+                <motion.div
+                  className="about__stat-icon"
+                  style={{ '--icon-color': stat.color }}
+                  whileHover={{ scale: 1.12, rotate: 8 }}
+                  transition={{
+                    type: 'spring',
+                    stiffness: 300
+                  }}
+                >
+                  {stat.icon}
+                </motion.div>
+
                 <div className="about__stat-info">
-                  <span className="about__stat-value">{stat.value}</span>
-                  <span className="about__stat-label">{stat.label}</span>
+                  <span className="about__stat-value">
+                    {stat.value}
+                  </span>
+                  <span className="about__stat-label">
+                    {stat.label}
+                  </span>
                 </div>
               </motion.div>
             ))}
           </motion.div>
+
         </div>
       </div>
     </section>

@@ -1,16 +1,42 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { HiAcademicCap, HiBriefcase, HiStar, HiUserGroup } from 'react-icons/hi';
+import {
+  HiAcademicCap,
+  HiBriefcase,
+  HiStar,
+  HiBadgeCheck
+} from 'react-icons/hi';
 import './About.css';
 
 
 
+
 const stats = [
-  { icon: <HiBriefcase />, value: 'Fresh Graduate', label: 'Status' },
-  { icon: <HiAcademicCap />, value: 'S.Tr.Pi.', label: 'Gelar' },
-  { icon: <HiStar />, value: 'IPB University', label: 'Universitas' },
-  { icon: <HiBadgeCheck />, value: 'BNSP Certified', label: 'Sertifikasi' },
+  {
+    icon: <HiBriefcase />,
+    value: 'Fresh Graduate',
+    label: 'Status',
+    color: '#FF6B6B',
+  },
+  {
+    icon: <HiAcademicCap />,
+    value: 'S.Tr.Pi.',
+    label: 'Gelar',
+    color: '#FFC857',
+  },
+  {
+    icon: <HiStar />,
+    value: 'IPB University',
+    label: 'Universitas',
+    color: '#55C2A3',
+  },
+  {
+    icon: <HiBadgeCheck />,
+    value: 'BNSP Certified',
+    label: 'Sertifikasi',
+    color: '#8B9CFF',
+  },
 ];
 
 export default function About() {
@@ -61,12 +87,16 @@ export default function About() {
               </p>
             </div>
           </motion.div>
-
-          <motion.div
-            className="about__stats"
-            initial={{ opacity: 0, x: 50 }}
-            animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.4 }}
+          
+<motion.div
+  className="about__stat-icon"
+  style={{ '--icon-color': stat.color }}
+  whileHover={{ scale: 1.12, rotate: 8 }}
+  transition={{ type: 'spring', stiffness: 300 }}
+>
+  {stat.icon}
+</motion.div>
+          
           >
             {stats.map((stat, index) => (
               <motion.div

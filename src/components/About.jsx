@@ -4,12 +4,30 @@ import { useRef } from 'react';
 import { HiAcademicCap, HiBriefcase, HiStar, HiUserGroup } from 'react-icons/hi';
 import './About.css';
 
+
 const stats = [
-  { icon: <HiBriefcase />, value: 'Fresh Graduate', label: 'Status' },
-  { icon: <HiAcademicCap />, value: 'S.Tr.Pi.', label: 'Gelar' },
-  { icon: <HiStar />, value: 'IPB University', label: 'Universitas' },
-  { icon: <HiUserGroup />, value: 'Leader', label: 'Karakter' },
+  {
+    icon: <HiBriefcase />,
+    value: 'Fresh Graduate',
+    label: 'Status',
+  },
+  {
+    icon: <HiAcademicCap />,
+    value: 'S.Tr.Pi.',
+    label: 'Gelar',
+  },
+  {
+    icon: <HiStar />,
+    value: 'IPB University',
+    label: 'Universitas',
+  },
+  {
+    icon: <HiBadgeCheck />,
+    value: 'BNSP Certified',
+    label: 'Certification',
+  },
 ];
+
 
 export default function About() {
   const ref = useRef(null);

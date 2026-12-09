@@ -60,18 +60,39 @@
   cursor: default;
 }
 
+
 .about__stat-icon {
-  width: 48px;
-  height: 48px;
-  min-width: 48px;
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: var(--radius-md);
-  background: rgba(229, 62, 62, 0.1);
-  color: var(--color-secondary);
-  font-size: var(--font-size-xl);
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.04)
+  );
+
+  color: var(--icon-color);
+  font-size: 2rem;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-shadow: 0 4px 20px
+    color-mix(in srgb, var(--icon-color) 18%, transparent);
+
+  transition: all 0.3s ease;
 }
+
+.about__stat-card:hover .about__stat-icon {
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 6px 25px
+    color-mix(in srgb, var(--icon-color) 30%, transparent);
+}
+
 
 .about__stat-info {
   display: flex;

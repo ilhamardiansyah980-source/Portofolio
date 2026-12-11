@@ -1,4 +1,3 @@
-
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import {
@@ -23,10 +22,10 @@ const stats = [
     color: '#FFC857',
   },
   {
-  icon: <HiOfficeBuilding />,
-  value: 'IPB University',
-  label: 'Universitas',
-  color: '#55C2A3',
+    icon: <HiOfficeBuilding />,
+    value: 'IPB University',
+    label: 'Universitas',
+    color: '#55C2A3',
   },
   {
     icon: <HiBadgeCheck />,
@@ -61,6 +60,7 @@ export default function About() {
 
         <div className="about__grid">
 
+          {/* KIRI */}
           <motion.div
             className="about__text-card glass-card"
             initial={{ opacity: 0, x: -50 }}
@@ -93,47 +93,67 @@ export default function About() {
             </div>
           </motion.div>
 
-          <motion.div
-            className="about__stats"
-            initial={{ opacity: 0, x: 50 }}
-            animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.4 }}
-          >
-            {stats.map((stat, index) => (
-              <motion.div
-                key={stat.label}
-                className="about__stat-card glass-card"
-                initial={{ opacity: 0, y: 20 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{
-                  duration: 0.5,
-                  delay: 0.5 + index * 0.1
-                }}
-              >
+          {/* KANAN: stats + foto */}
+          <div className="about__right">
+
+            <motion.div
+              className="about__stats"
+              initial={{ opacity: 0, x: 50 }}
+              animate={isInView ? { opacity: 1, x: 0 } : {}}
+              transition={{ duration: 0.6, delay: 0.4 }}
+            >
+              {stats.map((stat, index) => (
                 <motion.div
-                  className="about__stat-icon"
-                  style={{ '--icon-color': stat.color }}
-                  whileHover={{ scale: 1.12, rotate: 8 }}
+                  key={stat.label}
+                  className="about__stat-card glass-card"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{
-                    type: 'spring',
-                    stiffness: 300
+                    duration: 0.5,
+                    delay: 0.5 + index * 0.1
                   }}
                 >
-                  {stat.icon}
+                  <motion.div
+                    className="about__stat-icon"
+                    style={{ '--icon-color': stat.color }}
+                    whileHover={{ scale: 1.12, rotate: 8 }}
+                    transition={{
+                      type: 'spring',
+                      stiffness: 300
+                    }}
+                  >
+                    {stat.icon}
+                  </motion.div>
+
+                  <div className="about__stat-info">
+                    <span className="about__stat-value">
+                      {stat.value}
+                    </span>
+                    <span className="about__stat-label">
+                      {stat.label}
+                    </span>
+                  </div>
                 </motion.div>
+              ))}
+            </motion.div>
 
-                <div className="about__stat-info">
-                  <span className="about__stat-value">
-                    {stat.value}
-                  </span>
-                  <span className="about__stat-label">
-                    {stat.label}
-                  </span>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
+            <motion.figure
+              className="about__photo"
+              initial={{ opacity: 0, y: 30 }}
+              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.6, delay: 0.9 }}
+            >
+              <img
+                src="/images/fotowisuda.JPEG"
+                alt="Ilham Ardiansyah, lulusan S.Tr.Pi. IPB University"
+                loading="lazy"
+              />
+              <figcaption className="about__photo-badge">
+                S.Tr.Pi. · IPB University · Cumlaude
+              </figcaption>
+            </motion.figure>
 
+          </div>
         </div>
       </div>
     </section>

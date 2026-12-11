@@ -1,0 +1,16 @@
+.animated-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  /* sisi kiri (teks) dibuat lebih redup biar tetap terbaca */
+  -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.45), #000 55%);
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.45), #000 55%);
+}
+
+.animated-bg canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

@@ -2,13 +2,13 @@ import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { HiDownload, HiMail, HiFolderOpen } from 'react-icons/hi';
 import { FaLinkedinIn, FaInstagram } from 'react-icons/fa';
-import ParticleBackground from './ParticleBackground';
+import AnimatedBackground from './AnimatedBackground';
 import './Hero.css';
 
 export default function Hero() {
   return (
     <section className="hero" id="home">
-      <ParticleBackground />
+      <AnimatedBackground />
       <div className="hero__bg-glow hero__bg-glow--1" />
       <div className="hero__bg-glow hero__bg-glow--2" />
 
@@ -77,46 +77,66 @@ export default function Hero() {
             </motion.p>
 
             <motion.div
-  className="hero__actions"
-  initial={{ opacity: 0, y: 20 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ delay: 1 }}
->
-  <a href="/CV_Ilham_Ardiansyah.pdf" download className="btn btn-primary" id="download-cv-btn">
-    <HiDownload /> Download CV
-  </a>
+              className="hero__actions"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1 }}
+            >
+              <a
+                href="/CV_Ilham_Ardiansyah.pdf"
+                download
+                className="btn btn-primary"
+                id="download-cv-btn"
+              >
+                <HiDownload /> Download CV
+              </a>
 
-  <a
-    href="#contact"
-    className="btn btn-outline"
-    id="contact-btn"
-    onClick={(e) => {
-      e.preventDefault();
-      document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
-    }}
-  >
-    <HiMail /> Contact Me
-  </a>
-            <a
-  href="/dokumen/Ilham%20Ardiansyah.zip"
-  download="Berkas_Pendukung_Ilham_Ardiansyah.zip"
-  className="btn btn-outline"
-  id="supporting-docs-btn"
->
-  <HiFolderOpen /> Berkas Pendukung
-</a>
-</motion.div>
-  
+              <a
+                href="#contact"
+                className="btn btn-outline"
+                id="contact-btn"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
+                <HiMail /> Contact Me
+              </a>
+
+              <a
+                href="/dokumen/Ilham%20Ardiansyah.zip"
+                download="Berkas_Pendukung_Ilham_Ardiansyah.zip"
+                className="btn btn-outline"
+                id="supporting-docs-btn"
+              >
+                <HiFolderOpen /> Berkas Pendukung
+              </a>
+            </motion.div>
 
             <motion.div
+              className="hero__socials"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 1.2 }}
             >
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hero__social-link" aria-label="LinkedIn" id="linkedin-link">
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero__social-link"
+                aria-label="LinkedIn"
+                id="linkedin-link"
+              >
                 <FaLinkedinIn />
               </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hero__social-link" aria-label="Instagram" id="instagram-link">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hero__social-link"
+                aria-label="Instagram"
+                id="instagram-link"
+              >
                 <FaInstagram />
               </a>
             </motion.div>

@@ -1,4 +1,3 @@
-import HeroBackground from "./HeroBackground";
 import { useEffect, useRef } from 'react';
 import './HeroBackground.css';
 

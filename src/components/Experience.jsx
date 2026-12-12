@@ -1,3 +1,4 @@
+import ExperienceDiver from './ExperienceDiver';
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { HiBriefcase, HiLocationMarker, HiCalendar } from 'react-icons/hi';

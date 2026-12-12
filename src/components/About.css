@@ -169,7 +169,15 @@
     margin-inline: auto;
   }
 }
+.about {
+  position: relative;
+  overflow: hidden;
+}
 
+.about .container {
+  position: relative;
+  z-index: 1;
+}
 @media (max-width: 480px) {
   .about__stats {
     grid-template-columns: 1fr;

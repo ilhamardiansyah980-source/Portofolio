@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react';
-import './HeroBackground.css';
+import { motion } from 'framer-motion';
+import { TypeAnimation } from 'react-type-animation';
 import { HiDownload, HiMail, HiFolderOpen } from 'react-icons/hi';
 import { FaLinkedinIn, FaInstagram } from 'react-icons/fa';
 import HeroBackground from './HeroBackground';

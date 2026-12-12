@@ -1,3 +1,4 @@
+import AnimatedBackground from './AnimatedBackground';
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import {
@@ -42,10 +43,11 @@ export default function About() {
     margin: '-100px'
   });
 
-  return (
-    <section className="about section" id="about">
-      <div className="container" ref={ref}>
-
+return (
+  <section className="about section" id="about">
+    <AnimatedBackground />
+    <div className="container" ref={ref}>
+      
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}

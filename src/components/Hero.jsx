@@ -8,7 +8,7 @@ import './Hero.css';
 export default function Hero() {
   return (
     <section className="hero" id="home">
-      <AnimatedBackground />
+      <HeroBackground />
       <div className="hero__bg-glow hero__bg-glow--1" />
       <div className="hero__bg-glow hero__bg-glow--2" />
 

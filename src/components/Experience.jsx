@@ -74,6 +74,7 @@ export default function Experience() {
 
   return (
     <section className="experience section" id="experience">
+      <ExperienceDiver />
       <div className="container" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 30 }}

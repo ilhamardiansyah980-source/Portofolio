@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { TypeAnimation } from 'react-type-animation';
 import { HiDownload, HiMail, HiFolderOpen } from 'react-icons/hi';
 import { FaLinkedinIn, FaInstagram } from 'react-icons/fa';
-import AnimatedBackground from './AnimatedBackground';
+import HeroBackground from './HeroBackground';
 import './Hero.css';
 
 export default function Hero() {

@@ -1,16 +1,106 @@
+/* Background sinar bawah laut, warna aksen merah.
+   Induknya (section) harus punya position: relative dan overflow: hidden. */
+
 .animated-bg {
+  --ab-red: 230, 57, 70;
   position: absolute;
   inset: 0;
-  z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  /* sisi kiri (teks) dibuat lebih redup biar tetap terbaca */
-  -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.45), #000 55%);
-  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0.45), #000 55%);
+  z-index: 0;
 }
 
-.animated-bg canvas {
-  width: 100%;
-  height: 100%;
-  display: block;
+/* Cahaya redup dari atas, sebagai sumber sinar */
+.animated-bg__glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 45% at 50% -5%,
+    rgba(var(--ab-red), 0.22),
+    transparent 70%
+  );
+}
+
+/* Berkas sinar miring yang bergoyang pelan */
+.animated-bg__ray {
+  position: absolute;
+  top: -10%;
+  left: var(--x);
+  width: var(--w);
+  height: 125%;
+  background: linear-gradient(
+    to bottom,
+    rgba(var(--ab-red), var(--o)),
+    rgba(var(--ab-red), 0) 85%
+  );
+  filter: blur(8px);
+  transform-origin: top center;
+  transform: skewX(-18deg);
+  animation: ab-sway var(--d) ease-in-out infinite alternate;
+  animation-delay: var(--delay);
+  will-change: transform, opacity;
+}
+
+@keyframes ab-sway {
+  from {
+    transform: translateX(-28px) skewX(-16deg);
+    opacity: 0.55;
+  }
+  to {
+    transform: translateX(28px) skewX(-22deg);
+    opacity: 1;
+  }
+}
+
+/* Partikel kecil naik dari bawah */
+.animated-bg__dust {
+  position: absolute;
+  bottom: -10px;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: rgba(var(--ab-red), 0.8);
+  box-shadow: 0 0 8px rgba(var(--ab-red), 0.6);
+  opacity: 0;
+  animation: ab-rise var(--d) linear infinite;
+  animation-delay: var(--delay);
+}
+
+@keyframes ab-rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-520px);
+    opacity: 0;
+  }
+}
+
+/* Di HP: sinar lebih sedikit biar ringan dan teks tetap terbaca */
+@media (max-width: 640px) {
+  .animated-bg__ray:nth-child(even) {
+    display: none;
+  }
+  .animated-bg__dust:nth-child(n + 6) {
+    display: none;
+  }
+}
+
+/* Hormati pengaturan "kurangi gerakan" di perangkat pengunjung */
+@media (prefers-reduced-motion: reduce) {
+  .animated-bg__ray,
+  .animated-bg__dust {
+    animation: none;
+  }
+  .animated-bg__dust {
+    display: none;
+  }
 }

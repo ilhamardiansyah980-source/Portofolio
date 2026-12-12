@@ -1,0 +1,106 @@
+/* Penyelam yang ikut turun saat section Experience di-scroll.
+   Induknya (section Experience) harus punya position: relative dan overflow: hidden. */
+
+.exp-diver {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3; /* di atas konten. Ubah ke 0 kalau mau penyelam berada di belakang kartu */
+}
+
+.exp-diver__actor {
+  position: absolute;
+  width: 140px;
+  height: 80px;
+  will-change: transform;
+}
+
+/* Melayang naik-turun pelan */
+.exp-diver__float {
+  width: 100%;
+  height: 100%;
+  animation: exp-diver-float 3.6s ease-in-out infinite;
+}
+
+/* Miring ke bawah, seperti sedang menyelam turun */
+.exp-diver__tilt {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: rotate(16deg);
+  filter: drop-shadow(0 6px 14px rgba(230, 57, 70, 0.25));
+}
+
+.exp-diver__tilt svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@keyframes exp-diver-float {
+  0%, 100% { transform: translateY(-4px); }
+  50% { transform: translateY(5px); }
+}
+
+/* Tendangan kaki */
+.exp-diver__leg {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+  animation: exp-diver-kick 0.9s ease-in-out infinite;
+}
+
+.exp-diver__leg--b {
+  animation-delay: -0.45s;
+}
+
+@keyframes exp-diver-kick {
+  0%, 100% { transform: rotate(-9deg); }
+  50% { transform: rotate(9deg); }
+}
+
+/* Gelembung keluar dari masker */
+.exp-diver__bubble {
+  position: absolute;
+  left: 82%;
+  top: 22%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.12);
+  opacity: 0;
+  animation: exp-diver-bubble 3s ease-in infinite;
+}
+
+.exp-diver__bubble--1 { animation-delay: 0s; }
+.exp-diver__bubble--2 { animation-delay: 0.8s; width: 5px; height: 5px; }
+.exp-diver__bubble--3 { animation-delay: 1.5s; width: 9px; height: 9px; }
+.exp-diver__bubble--4 { animation-delay: 2.2s; width: 4px; height: 4px; }
+
+@keyframes exp-diver-bubble {
+  0% { transform: translate(0, 0) scale(0.6); opacity: 0; }
+  20% { opacity: 0.9; }
+  100% { transform: translate(10px, -70px) scale(1.1); opacity: 0; }
+}
+
+/* HP: penyelam lebih kecil */
+@media (max-width: 640px) {
+  .exp-diver__actor {
+    width: 92px;
+    height: 53px;
+  }
+}
+
+/* Hormati pengaturan "kurangi gerakan" */
+@media (prefers-reduced-motion: reduce) {
+  .exp-diver__float,
+  .exp-diver__leg,
+  .exp-diver__bubble {
+    animation: none;
+  }
+  .exp-diver__bubble {
+    display: none;
+  }
+}

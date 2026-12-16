@@ -35,21 +35,7 @@ const experiences = [
     isCurrent: false, // <-- diubah dari true ke false
     image: '/Anyer.jpeg',
   },
-  {
-    title: 'Staff hatchery',
-    company: 'PT Suri Tani Pemuka',
-    location: 'Anyer Banten',
-    period: '2025',
-    description:
-      'Terlibat dalam kegiatan operasional dan monitoring proses kerja untuk memastikan kegiatan berjalan sesuai prosedur dan target yang ditetapkan.',
-    highlights: [
-      'Monitoring kualitas dan kondisi operasional secara berkala serta mengidentifikasi permasalahan selama proses berlangsung',
-      'Berpartisipasi dalam kegiatan produksi, quality control, pencatatan hasil, hingga proses distribusi',
-      'Bekerja secara kolaboratif dengan tim dalam mendukung kelancaran kegiatan operasional dan pencapaian target kerja',
-    ],
-    isCurrent: true,
-          image: '/Anyer.jpeg',
-  },
+  
   {
     title: 'Shrimp Farm Technician',
     company: 'PT Suri Tani Pemuka',

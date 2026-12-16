@@ -71,9 +71,12 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8 }}
             >
-              Lulusan Sekolah Vokasi IPB dengan keahlian di bidang teknologi dan manajemen
-              akuakultur terapan. Berdedikasi untuk mengoptimalkan proses produksi
-              dengan pendekatan inovatif dan terukur.
+              Lulusan Sekolah Vokasi IPB University dari program studi Teknologi dan Manajemen Pembenihan Ikan.
+              Memiliki pemahaman dalam pengelolaan proses produksi, operasional pembenihan, serta pengendalian kualitas.
+              Berorientasi pada efektivitas kerja, ketelitian, dan penerapan solusi berbasis data 
+              untuk mendukung peningkatan produktivitas dan kualitas hasil produksi.
+              
+              
             </motion.p>
 
             <motion.div

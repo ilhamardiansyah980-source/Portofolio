@@ -6,6 +6,36 @@ import './Experience.css';
 
 const experiences = [
   {
+    title: 'Shrimp Hatchery Production & Operations', // ganti sesuai jabatan
+    company: 'PT SyAqua', // ganti
+    location: 'Anyer, Banten', // ganti
+    period: '2026- Now', // ganti, misal '2026 - Sekarang'
+    description:
+      'Bertanggung jawab dalam mengelola dan mengawasi kegiatan produksi benur udang di hatchery untuk memastikan proses produksi berjalan efektif sesuai SOP dan standar kualitas yang ditetapkan.',
+    highlights: [
+      'Mengelola pemeliharaan induk, maturasi, pemijahan, dan penetasan telur',
+      'Melakukan pemeliharaan larva serta monitoring kualitas air secara berkala',
+      'Mengendalikan kesehatan larva dan memastikan produksi sesuai SOP dan standar kualitas',
+    ],
+    isCurrent: true,
+    image: '/SyAqua.jpeg', 
+  },
+  {
+    title: 'Staff hatchery',
+    company: 'PT Suri Tani Pemuka',
+    location: 'Anyer Banten',
+    period: '2025',
+    description:
+      'Terlibat dalam kegiatan operasional dan monitoring proses kerja untuk memastikan kegiatan berjalan sesuai prosedur dan target yang ditetapkan.',
+    highlights: [
+      'Monitoring kualitas dan kondisi operasional secara berkala serta mengidentifikasi permasalahan selama proses berlangsung',
+      'Berpartisipasi dalam kegiatan produksi, quality control, pencatatan hasil, hingga proses distribusi',
+      'Bekerja secara kolaboratif dengan tim dalam mendukung kelancaran kegiatan operasional dan pencapaian target kerja',
+    ],
+    isCurrent: false, // <-- diubah dari true ke false
+    image: '/Anyer.jpeg',
+  },
+  {
     title: 'Staff hatchery',
     company: 'PT Suri Tani Pemuka',
     location: 'Anyer Banten',

@@ -18,7 +18,7 @@ const experiences = [
       'Mengendalikan kesehatan larva dan memastikan produksi sesuai SOP dan standar kualitas',
     ],
     isCurrent: true,
-    image: '/SyAqua.jpeg', 
+    image: '/syaqua.jpeg', 
   },
   {
     title: 'Staff hatchery',

@@ -9,7 +9,7 @@ const experiences = [
     title: 'Shrimp Hatchery Production & Operations', // ganti sesuai jabatan
     company: 'PT SyAqua', // ganti
     location: 'Anyer, Banten', // ganti
-    period: '2026- Now', // ganti, misal '2026 - Sekarang'
+    period: '2026 - Now', // ganti, misal '2026 - Sekarang'
     description:
       'Bertanggung jawab dalam mengelola dan mengawasi kegiatan produksi benur udang di hatchery untuk memastikan proses produksi berjalan efektif sesuai SOP dan standar kualitas yang ditetapkan.',
     highlights: [

@@ -7,7 +7,7 @@ import './Experience.css';
 const experiences = [
   {
     title: 'Shrimp Hatchery Production & Operations', // ganti sesuai jabatan
-    company: 'PT SyAqua', // ganti
+    company: 'PT SyAqua Indonesia', // ganti
     location: 'Anyer, Banten', // ganti
     period: 'Present', // ganti, misal '2026 - Sekarang'
     description:
